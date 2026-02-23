@@ -1,0 +1,12 @@
+{
+  "name": "mac-infra-audit",
+  "version": "1.0.0",
+  "description": "Machine/infrastructure-specific macOS audit scanner (read-only)",
+  "type": "module",
+  "scripts": {
+    "scan": "bun src/cli.js scan",
+    "baseline-save": "bun src/cli.js baseline save",
+    "baseline-compare": "bun src/cli.js baseline compare",
+    "report": "bun src/cli.js report --format markdown"
+  }
+}

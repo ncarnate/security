@@ -1,0 +1,11 @@
+# Private local material (machine config, runbooks, prompts, audits)
+private/
+
+# Generated scanner artifacts
+mac-security-audit/reports/
+mac-security-audit/baselines/
+mac-infra-audit/reports/
+mac-infra-audit/baselines/
+
+# Legacy fallback local config path (kept for compatibility)
+mac-infra-audit/config.js
